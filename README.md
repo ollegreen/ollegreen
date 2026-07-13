@@ -4,7 +4,7 @@ before this, was at Amazon and did some applied LLMs with agentic achitectures f
 
 started to explore LLMs in 2020, where I did my favorite project of all time: publishing the worlds first book produced by GPT-3 (research-alpha) -> [Bob The Robot](https://www.amazon.co.uk/Bob-Robot-Exploring-Artificial-Intelligence-ebook/dp/B08GL2YWGY). led to working with UNESCO today on how to look at AI generated work for their [Memory of the World Programme](https://www.unesco.org/en/memory-world/about) which I would recommend you to stop and think about. imagine for just a cheeky second that GPT-102 would create a book that had the same cultural impact as the [behaim-globe](https://www.unesco.org/en/memory-world/behaim-globe); should/could this be considered as human heritage? should it be a separate class called 'artificial heritage'? my stance is since we can't reliably separate AI from human produced artefacts as of May 2025, it should just be considered human heritage. but means ai overlords are fusing into mankinds cultural heritage. which is debatable if it's rad or not.
 
-guest lecturer @ Stockholm University since 2020 — talking about some tips on applied science in operations. love it
+guest lecturer @ stockholm university since 2020 — talking about some tips on applied science in operations. love it
 
 a couple PyCon Sweden talks — walked through GPT-3 research alpha (2020) and one on making time series forecasting less painful (2021)
 
