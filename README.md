@@ -1,6 +1,8 @@
 reducing the pool of finance bros through [reasoning workflows](https://morphonlabs.com/) and agentic financial research applications
 
-current sole focus is to build a forecasting agent to replace visible alpha consensus data
+building;
+1. agentic asset allocation / portfolio management
+2. agentic forecasting to replace visible alpha consensus data
 
 before this, was at Amazon and did some applied LLMs with agentic achitectures for tools and reasoning, but biggest focus on ETA predictions for transportation networks (geo-graph traversal and quantile transformers for distrubution based forecasting), some demand forecasting, and cost optimisation. good times
 
